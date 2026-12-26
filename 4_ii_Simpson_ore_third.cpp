@@ -35,9 +35,9 @@ int main()
     for (int i = 1; i < n; i++)
     {
         if (i % 2 == 0)
-            sum += 2 * y[i];
+            sum = sum + 2 * y[i];
         else
-            sum += 4 * y[i];
+            sum = sum + 4 * y[i];
     }
 
     double ans = sum * (h / 3);
