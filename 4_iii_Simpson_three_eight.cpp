@@ -35,7 +35,7 @@ int main()
         else
             sum += 3 * y[i];
     }
-    double ans = (3 * h * sum) / 8;
+    double ans = (3 * h * sum) / 8.0;
     cout << "The integral is: " << ans << endl;
     double exact = atan(b) - atan(a);
     double pcerr = fabs((exact - ans) / exact) * 100;
