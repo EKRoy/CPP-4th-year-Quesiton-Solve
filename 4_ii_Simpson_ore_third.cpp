@@ -40,7 +40,7 @@ int main()
             sum = sum + 4 * y[i];
     }
 
-    double ans = sum * (h / 3);
+    double ans = sum * (h / 3.0);
     cout << " the integral is: " << ans << endl;
     double exact = log(1.0 + b) - log(1.0 + a);
     double pcerr = fabs((exact - ans) / exact) * 100;
