@@ -2,11 +2,6 @@
 // Numerical Integration using Trapezoidal Rule for ∫(1.5 to 3) x^2 dx
 #include <bits/stdc++.h>
 using namespace std;
-
-double f(double x)
-{
-    return x * x;
-}
 int main()
 {
     double a, b;
@@ -20,7 +15,7 @@ int main()
     for (int i = 0; i < n + 1; i++)
     {
         double xi = a + i * h;
-        y[i] = f(xi);
+        y[i]=xi*xi;
     }
     double sum = y[0] + y[n];
     for (int i = 1; i < n; i++)
@@ -30,9 +25,6 @@ int main()
     double ans = (h / 2.0) * sum;
     cout << "The integral is: " << ans << endl;
     double exact = (pow(b, 3) - pow(a, 3)) / 3.0;
-    // double exact;
-    // cout<<"Enter the exact value:"<<endl;
-    // cin>>exact;
     double pcerr = fabs((exact - ans) / exact) * 100;
     cout << "Percentage error: " << pcerr << " %" << endl;
 
