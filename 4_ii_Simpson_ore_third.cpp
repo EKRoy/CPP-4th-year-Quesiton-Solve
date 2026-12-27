@@ -4,11 +4,6 @@
 */
 #include <bits/stdc++.h>
 using namespace std;
-
-double f(double x)
-{
-    return 1 / (1 + x);
-}
 int main()
 {
     double a, b;
@@ -27,7 +22,7 @@ int main()
     for (int i = 0; i <= n; i++)
     {
         double xi = a + i * h;
-        y[i] = f(xi);
+        y[i]=1.0/(1+xi);
     }
 
     double sum = y[0] + y[n];
@@ -40,7 +35,7 @@ int main()
             sum = sum + 4 * y[i];
     }
 
-    double ans = sum * (h / 3.0);
+    double ans = sum * (h / 3);
     cout << " the integral is: " << ans << endl;
     double exact = log(1.0 + b) - log(1.0 + a);
     double pcerr = fabs((exact - ans) / exact) * 100;
