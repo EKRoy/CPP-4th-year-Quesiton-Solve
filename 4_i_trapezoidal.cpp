@@ -30,6 +30,9 @@ int main()
     double ans = (h / 2.0) * sum;
     cout << "The integral is: " << ans << endl;
     double exact = (pow(b, 3) - pow(a, 3)) / 3.0;
+    // double exact;
+    // cout<<"Enter the exact value:"<<endl;
+    // cin>>exact;
     double pcerr = fabs((exact - ans) / exact) * 100;
     cout << "Percentage error: " << pcerr << " %" << endl;
 
