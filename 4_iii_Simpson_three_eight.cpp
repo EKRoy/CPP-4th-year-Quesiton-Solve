@@ -27,9 +27,9 @@ int main()
     for (int i = 1; i < n; i++)
     {
         if (i % 3 == 0)
-            sum += 2 * y[i];
+            sum =sum+ 2 * y[i];
         else
-            sum += 3 * y[i];
+            sum =sum+ 3 * y[i];
     }
     double ans = (3 * h * sum) / 8.0;
     cout << "The integral is: " << ans << endl;
